@@ -131,11 +131,11 @@ function changePage() {
 // Configuração
 // ================================
 const horarios = {
-  "1": "B1 (04:45 às 10:45)",
-  "2": "B2 (05:45 às 11:45)",
-  "3": "BS (05:45 às 11:45)",
-  "4": "B3 (07:00 às 13:00)",
-  "5": "B4 (08:00 às 14:00)",
+  "B1": "B1 (04:45 às 10:45)",
+  "B2": "B2 (05:45 às 11:45)",
+  "BS": "BS (05:45 às 11:45)",
+  "B3": "B3 (07:00 às 13:00)",
+  "B4": "B4 (08:00 às 14:00)",
   "F": "Folga",
   "V": "Ferias"
 };
@@ -204,7 +204,15 @@ function montarShowTime() {
   
   // Agrupa todos os funcionários por dia
   for (let d = diaAtual; d <= ultimoDiaDoMes; d++) {
-    const listaPorHorario = { "1": [], "2": [], "3": [], "F": [] };
+    const listaPorHorario = {
+  "B1": [],
+  "B2": [],
+  "BS": [],
+  "B3": [],
+  "B4": [],
+  "F": [],
+  "V": []
+};
     
     for (const key in persons) {
       const p = persons[key];
