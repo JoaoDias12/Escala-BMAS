@@ -2,71 +2,98 @@
 // Dados simulados
 // ================================
 var persons = {
-  Lanis: {
-    Name: 'Alanis',
+
+  Caique: {
+    Name: 'Caique Freire Ferreira',
     DayOff: "5",
-    MonthDayOff: "5",
+    MonthDayOff: "9",
     DayOffs: [],
-    Double: false,
-    Times: ["3,1,F,3,1,1,3,1,3,F,F,1,1,3,1,1,3,F,1,3,1,3,1,3,F,F,3,1,3,1,3"],
+    Double: true,
+    Times: ["V,B4,B1,B2,F,F,B1,B1,BS,BS,B2,B2,F,B1,B1,B1,B1,B1,B2,F,F,BS,B1,BS,BS,B2,B2,F,B1,B1"],
     Vacation: false
   },
+
+  Claudio: {
+    Name: 'Claudio de Jesus Rocha',
+    DayOff: "31",
+    MonthDayOff: "8",
+    DayOffs: [],
+    Double: false,
+    Times: ["F,BS,BS,B1,B1,BS,B4,F,B1,B1,B1,B1,B1,B4,F,F,BS,BS,B1,B1,B2,B4,F,B2,B2,B1,B1,V,V,V"],
+    Vacation: false
+  },
+
+  Gabriel: {
+    Name: 'Gabriel Almeida Odoni Cipolla',
+    DayOff: "4",
+    MonthDayOff: "9",
+    DayOffs: [],
+    Double: false,
+    Times: ["B4,B4,B4,F,B4,B4,B4,B4,B4,B4,F,F,B4,B4,B4,B4,B4,B4,F,B4,B4,B4,B4,B4,B4,F,F,B4,B4,B4"],
+    Vacation: false
+  },
+
   Dias: {
-    Name: 'João Vitor Dias',
-    DayOff: "8",
-    MonthDayOff: "1",
-    DayOffs: [],
-    Double: false,
-    Times: ["1,1,3,1,3,F,3,1,1,3,1,3,F,F,3,1,3,1,3,1,F,1,3,1,1,3,1,F,F,3,1"],
-    Vacation: false
-  },
-  Pedro: {
-    Name: 'Pedro Henrique',
-    DayOff: "6",
-    MonthDayOff: "1",
-    DayOffs: [],
-    Double: true,
-    Times: ["3,1,2,F,F,V,V,V,V,V,V,F,V,V,V,V,V,V,F,F,V,V,V,V,V,V,F,V,V,V,V"],
-    Vacation: false
-  },
-  Flavio: {
-    Name: 'Flavio Lourenço',
-    DayOff: "8",
-    MonthDayOff: "1",
-    DayOffs: [],
-    Double: false,
-    Times: ["1,3,1,F,F,1,1,3,1,1,3,F,1,1,3,3,1,3,F,F,1,3,1,1,3,1,F,1,1,3,1"],
-    Vacation: false
-  },
-  Ramon: {
-    Name: 'Ramon Mendonça',
+    Name: 'Joao Vitor Dias',
     DayOff: "2",
-    MonthDayOff: "1",
+    MonthDayOff: "9",
     DayOffs: [],
     Double: false,
-    Times: ["1,3,1,1,1,3,F,F,3,1,1,3,1,3,F,3,1,1,1,3,3,F,F,3,1,1,3,3,1,F,3"],
+    Times: ["B3,F,B3,B3,B3,B3,B3,B3,F,F,B3,B3,B3,B3,B3,B3,F,B3,B3,B3,B3,B3,B3,F,F,B3,B3,B3,B3,B3"],
     Vacation: false
   },
-  Marya: {
-    Name: 'Marya Eduarda',
-    DayOff: "3",
-    MonthDayOff: "1",
+
+  Melissa: {
+    Name: 'Melissa do Espirito Santo',
+    DayOff: "1",
+    MonthDayOff: "9",
     DayOffs: [],
     Double: true,
-    Times: ["F,F,3,1,3,1,1,3,F,1,3,1,3,1,1,F,F,1,3,1,3,1,1,F,3,1,1,1,3,1,F"],
+    Times: ["F,F,B1,BS,BS,B2,B2,B1,F,B1,BS,BS,BS,B1,F,F,B1,B1,BS,BS,B1,B1,F,B1,B1,BS,BS,B1,B1,F"],
     Vacation: false
   },
-  Andreia: {
-    Name: 'Andreia',
-    DayOff: "3",
-    MonthDayOff: "1",
+
+  Lucas: {
+    Name: 'Lucas Cordeiro de Melo',
+    DayOff: "5",
+    MonthDayOff: "9",
+    DayOffs: [],
+    Double: false,
+    Times: ["B1,B1,B2,B4,F,B1,BS,BS,B2,B2,B4,F,F,BS,B1,B1,B2,B2,B4,F,B1,B1,BS,B1,B1,F,F,B1,BS,BS"],
+    Vacation: false
+  },
+
+  Richard: {
+    Name: "Richard A. Franca D'Avila",
+    DayOff: "6",
+    MonthDayOff: "9",
     DayOffs: [],
     Double: true,
-    Times: ["F,F,1,3,1,3,1,1,F,3,1,1,3,1,1,F,F,3,1,1,1,1,3,F,1,3,1,3,1,1,F"],
+    Times: ["B1,B1,B4,B4,B2,F,F,B4,B1,B4,B4,B4,B2,F,B2,B2,B4,B4,B4,B2,F,F,B1,B4,B4,B4,B4,B2,F,B1"],
+    Vacation: false
+  },
+
+  Sergio: {
+    Name: 'Sergio Goebi Mendes Santos',
+    DayOff: "0",
+    MonthDayOff: "0",
+    DayOffs: [],
+    Double: false,
+    Times: ["BS,B2,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V"],
+    Vacation: false
+  },
+
+  Wagner: {
+    Name: 'Wagner Alves dos Santos',
+    DayOff: "2",
+    MonthDayOff: "9",
+    DayOffs: [],
+    Double: true,
+    Times: ["B2,F,F,B1,B1,B1,B1,B2,B4,F,B1,B1,B1,B2,BS,BS,F,F,B1,B1,BS,B2,B2,B3,F,B1,B1,BS,B2,B2"],
     Vacation: false
   }
-};
 
+};
 
 
 let btnTimesShow = document.getElementById("btnTimesShow")
@@ -104,9 +131,11 @@ function changePage() {
 // Configuração
 // ================================
 const horarios = {
-  "1": "H1 (16:15 às 22:15)",
-  "2": "H2 (16:45 às 22:45)",
-  "3": "H3 (17:30 às 23:30)",
+  "1": "B1 (04:45 às 10:45)",
+  "2": "B2 (05:45 às 11:45)",
+  "3": "BS (05:45 às 11:45)",
+  "3": "B3 (07:00 às 13:00)",
+  "3": "B4 (08:00 às 14:00)",
   "F": "Folga",
   "V": "Ferias"
 };
@@ -424,7 +453,6 @@ function showDayOffs() {
     }
   }
 }
-
 
 
 
