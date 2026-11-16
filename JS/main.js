@@ -9,7 +9,7 @@ var persons = {
     MonthDayOff: "9",
     DayOffs: [],
     Double: true,
-    Times: ["V,B4,B1,B2,F,F,B1,B1,BS,BS,B2,B2,F,B1,B1,B1,B1,B1,B2,F,F,BS,B1,BS,BS,B2,B2,F,B1,B1"],
+    Times: ["B2,B4,B4,F,F,B1,B1,BS,B4,B4,B2,F,B1,B1,B1,B4,B4,B2,F,F,BS,B1,B4,B4,B4,B2,F,B1,B1,B2"],
     Vacation: false
   },
 
@@ -19,7 +19,7 @@ var persons = {
     MonthDayOff: "8",
     DayOffs: [],
     Double: false,
-    Times: ["F,BS,BS,B1,B1,BS,B4,F,B1,B1,B1,B1,B1,B4,F,F,BS,BS,B1,B1,B2,B4,F,B2,B2,B1,B1,V,V,V"],
+    Times: ["F,B1,B1,B1,B1,B2,B2,F,B2,B2,BS,B1,B1,B1,F,F,B1,B1,B1,B1,B1,F,B1,BS,BS,B1,B2,B4,F,F"],
     Vacation: false
   },
 
@@ -29,7 +29,7 @@ var persons = {
     MonthDayOff: "9",
     DayOffs: [],
     Double: false,
-    Times: ["B4,B4,B4,F,B4,B4,B4,B4,B4,B4,F,F,B4,B4,B4,B4,B4,B4,F,B4,B4,B4,B4,B4,B4,F,F,B4,B4,B4"],
+    Times: ["B4,F,B4,B4,B4,B4,B4,B4,F,F,B4,B4,B4,B4,B4,B4,F,B4,B4,B4,B4,B4,B4,F,F,B4,B4,B4,B4,B4"],
     Vacation: false
   },
 
@@ -39,7 +39,7 @@ var persons = {
     MonthDayOff: "9",
     DayOffs: [],
     Double: false,
-    Times: ["B3,F,B3,B3,B3,B3,B3,B3,F,F,B3,B3,B3,B3,B3,B3,F,B3,B3,B3,B3,B3,B3,F,F,B3,B3,B3,B3,B3"],
+    Times: ["B1,B1,B1,B1,B2,B4,F,F,B1,B1,B1,B1,B2,B4,F,B1,B1,B1,B2,B2,B4,F,F,B1,B1,B1,B1,B1,B4,F"],
     Vacation: false
   },
 
@@ -49,7 +49,7 @@ var persons = {
     MonthDayOff: "9",
     DayOffs: [],
     Double: true,
-    Times: ["F,F,B1,BS,BS,B2,B2,B1,F,B1,BS,BS,BS,B1,F,F,B1,B1,BS,BS,B1,B1,F,B1,B1,BS,BS,B1,B1,F"],
+    Times: ["BS,B2,F,F,B1,BS,BS,B2,B1,B1,F,BS,BS,B2,B2,B1,BS,F,F,BS,B2,BS,BS,B1,B1,F,B1,B2,B2,B1"],
     Vacation: false
   },
 
@@ -59,7 +59,7 @@ var persons = {
     MonthDayOff: "9",
     DayOffs: [],
     Double: false,
-    Times: ["B1,B1,B2,B4,F,B1,BS,BS,B2,B2,B4,F,F,BS,B1,B1,B2,B2,B4,F,B1,B1,BS,B1,B1,F,F,B1,BS,BS"],
+    Times: ["B3,F,BS,BS,BS,B1,F,B1,BS,BS,B1,B2,B4,F,BS,B2,B4,F,B1,B1,B1,B2,B2,B4,F,F,BS,BS,B1,BS"],
     Vacation: false
   },
 
@@ -69,7 +69,7 @@ var persons = {
     MonthDayOff: "9",
     DayOffs: [],
     Double: true,
-    Times: ["B1,B1,B4,B4,B2,F,F,B4,B1,B4,B4,B4,B2,F,B2,B2,B4,B4,B4,B2,F,F,B1,B4,B4,B4,B4,B2,F,B1"],
+    Times: ["B4,B4,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V"],
     Vacation: false
   },
 
@@ -79,17 +79,17 @@ var persons = {
     MonthDayOff: "0",
     DayOffs: [],
     Double: false,
-    Times: ["BS,B2,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V"],
+    Times: ["B1,BS,B2,B2,F,F,B1,B1,B4,B4,B4,B4,F,BS,B1,BS,B2,BS,BS,F,F,B1,B1,B2,B2,BS,B4,F,BS,B1"],
     Vacation: false
   },
 
-  Wagner: {
-    Name: 'Wagner Alves dos Santos',
+  GabrielP: {
+    Name: 'Gabriel Pereira dos Santos',
     DayOff: "2",
     MonthDayOff: "9",
     DayOffs: [],
-    Double: true,
-    Times: ["B2,F,F,B1,B1,B1,B1,B2,B4,F,B1,B1,B1,B2,BS,BS,F,F,B1,B1,BS,B2,B2,B3,F,B1,B1,BS,B2,B2"],
+    Double: false,
+    Times: ["V,V,V,B3,B3,B3,B3,B3,B3,F,B3,B3,B3,B3,B3,F,F,B3,B3,B3,B3,B3,B3,F,B3,B3,B3,B3,B3,B3"],
     Vacation: false
   }
 
