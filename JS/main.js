@@ -5,91 +5,91 @@ var persons = {
 
   Caique: {
     Name: 'Caique Freire Ferreira',
-    DayOff: "5",
-    MonthDayOff: "9",
+    DayOff: "27",
+    MonthDayOff: "12",
     DayOffs: [],
     Double: true,
-    Times: ["B2,B4,B4,F,F,B1,B1,BS,B4,B4,B2,F,B1,B1,B1,B4,B4,B2,F,F,BS,B1,B4,B4,B4,B2,F,B1,B1,B2"],
+    Times: ["B4,B4,B2,F,F,B1,B4,B4,B4,B4,B3,F,B1,BS,B4,B4,B4,B4,F,F,BS,B4,B2,B4,BS,B4,F,B1,B1,B4,B1"],
     Vacation: false
   },
 
   Claudio: {
     Name: 'Claudio de Jesus Rocha',
-    DayOff: "31",
-    MonthDayOff: "8",
+    DayOff: "29",
+    MonthDayOff: "12",
     DayOffs: [],
     Double: false,
-    Times: ["F,B1,B1,B1,B1,B2,B2,F,B2,B2,BS,B1,B1,B1,F,F,B1,B1,B1,B1,B1,F,B1,BS,BS,B1,B2,B4,F,F"],
+    Times: ["B2,BS,B1,B2,BS,F,B2,B1,B2,BS,BS,B1,F,F,B2,B2,B4,B1,B2,B4,F,BS,BS,B4,B4,B1,B4,F,F,B1,B4"],
     Vacation: false
   },
 
   Gabriel: {
     Name: 'Gabriel Almeida Odoni Cipolla',
-    DayOff: "4",
-    MonthDayOff: "9",
+    DayOff: "31",
+    MonthDayOff: "12",
     DayOffs: [],
     Double: false,
-    Times: ["B4,F,B4,B4,B4,B4,B4,B4,F,F,B4,B4,B4,B4,B4,B4,F,B4,B4,B4,B4,B4,B4,F,F,B4,B4,B4,B4,B4"],
+    Times: ["B4,F,B4,B4,B4,B4,B4,B4,F,F,B4,B4,B4,B4,B4,B4,F,B4,B4,B4,B4,B4,F,F,B4,B4,B4,B4,B4,B4,F"],
     Vacation: false
   },
 
   Dias: {
     Name: 'Joao Vitor Dias',
-    DayOff: "2",
-    MonthDayOff: "9",
+    DayOff: "31",
+    MonthDayOff: "12",
     DayOffs: [],
     Double: false,
-    Times: ["B1,B1,B1,B1,B2,B4,F,F,B1,B1,B1,B1,B2,B4,F,B1,B1,B1,B2,B2,B4,F,F,B1,B1,B1,B1,B1,B4,F"],
+    Times: ["B1,B1,BS,BS,B1,B4,F,F,B1,B1,B1,BS,BS,B4,F,B1,BS,BS,B1,BS,B4,F,F,B1,F,BS,BS,B2,B2,B2,F"],
     Vacation: false
   },
 
   Melissa: {
     Name: 'Melissa do Espirito Santo',
-    DayOff: "1",
-    MonthDayOff: "9",
+    DayOff: "26",
+    MonthDayOff: "12",
     DayOffs: [],
     Double: true,
-    Times: ["BS,B2,F,F,B1,BS,BS,B2,B1,B1,F,BS,BS,B2,B2,B1,BS,F,F,BS,B2,BS,BS,B1,B1,F,B1,B2,B2,B1"],
+    Times: ["B1,B1,F,F,B1,B1,B1,B1,B1,B1,F,B1,B1,B1,B1,B1,B1,F,F,B1,B1,B1,B1,B1,B1,F,B1,B1,B1,B1,B1"],
     Vacation: false
   },
 
   Lucas: {
     Name: 'Lucas Cordeiro de Melo',
-    DayOff: "5",
-    MonthDayOff: "9",
+    DayOff: "27",
+    MonthDayOff: "12",
     DayOffs: [],
     Double: false,
-    Times: ["B3,F,BS,BS,BS,B1,F,B1,BS,BS,B1,B2,B4,F,BS,B2,B4,F,B1,B1,B1,B2,B2,B4,F,F,BS,BS,B1,BS"],
+    Times: ["B3,B4,F,B1,F,BS,BS,B2,B4,B4,B4,F,F,B1,BS,BS,B1,B2,B4,F,B1,B1,B1,B2,B2,B2,F,BS,BS,BS,BS"],
     Vacation: false
   },
 
   Richard: {
     Name: "Richard A. Franca D'Avila",
-    DayOff: "6",
-    MonthDayOff: "9",
+    DayOff: "30",
+    MonthDayOff: "12",
     DayOffs: [],
     Double: true,
-    Times: ["B4,B4,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V,V"],
+    Times: ["V,V,B1,B1,B2,B2,B3,F,B3,B3,B2,B2,B2,B2,F,F,B3,B3,B1,B1,B2,F,B4,B3,B1,B3,B1,B3,F,F,B4"],
     Vacation: false
   },
 
   Sergio: {
     Name: 'Sergio Goebi Mendes Santos',
-    DayOff: "0",
-    MonthDayOff: "0",
+    DayOff: "30",
+    MonthDayOff: "12",
     DayOffs: [],
     Double: false,
-    Times: ["B1,BS,B2,B2,F,F,B1,B1,B4,B4,B4,B4,F,BS,B1,BS,B2,BS,BS,F,F,B1,B1,B2,B2,BS,B4,F,BS,B1"],
+    Times: ["BS,B2,B4,B4,F,F,B1,BS,BS,B2,B1,B4,F,F,B1,B3,B2,B1,BS,B2,F,B2,B4,BS,F,B1,B2,B4,B4,F,B2"],
     Vacation: false
   },
 
   GabrielP: {
     Name: 'Gabriel Pereira dos Santos',
-    DayOff: "2",
-    MonthDayOff: "9",
+    DayOff: "31",
+    MonthDayOff: "12",
     DayOffs: [],
     Double: false,
-    Times: ["V,V,V,B3,B3,B3,B3,B3,B3,F,B3,B3,B3,B3,B3,F,F,B3,B3,B3,B3,B3,B3,F,B3,B3,B3,B3,B3,B3"],
+    Times: ["F,B3,B3,B3,B3,B3,F,B3,B3,B3,B3,B3,B3,F,B3,B3,B3,B3,B3,B3,F,F,B3,B3,F,B3,B3,B3,B3,B3,F"],
     Vacation: false
   }
 
