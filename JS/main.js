@@ -5,7 +5,7 @@ var persons = {
 
   Caique: {
     Name: 'Caique Freire Ferreira',
-    DayOff: "27",
+    DayOff: "4",
     MonthDayOff: "12",
     DayOffs: [],
     Double: true,
@@ -15,7 +15,7 @@ var persons = {
 
   Claudio: {
     Name: 'Claudio de Jesus Rocha',
-    DayOff: "29",
+    DayOff: "6",
     MonthDayOff: "12",
     DayOffs: [],
     Double: false,
@@ -25,7 +25,7 @@ var persons = {
 
   Gabriel: {
     Name: 'Gabriel Almeida Odoni Cipolla',
-    DayOff: "31",
+    DayOff: "2",
     MonthDayOff: "12",
     DayOffs: [],
     Double: false,
@@ -35,17 +35,17 @@ var persons = {
 
   Dias: {
     Name: 'Joao Vitor Dias',
-    DayOff: "31",
+    DayOff: "7",
     MonthDayOff: "12",
     DayOffs: [],
-    Double: false,
+    Double: true,
     Times: ["B1,B1,BS,BS,B1,B4,F,F,B1,B1,B1,BS,BS,B4,F,B1,BS,BS,B1,BS,B4,F,F,B1,F,BS,BS,B2,B2,B2,F"],
     Vacation: false
   },
 
   Melissa: {
     Name: 'Melissa do Espirito Santo',
-    DayOff: "26",
+    DayOff: "3",
     MonthDayOff: "12",
     DayOffs: [],
     Double: true,
@@ -55,7 +55,7 @@ var persons = {
 
   Lucas: {
     Name: 'Lucas Cordeiro de Melo',
-    DayOff: "27",
+    DayOff: "3",
     MonthDayOff: "12",
     DayOffs: [],
     Double: false,
@@ -65,30 +65,30 @@ var persons = {
 
   Richard: {
     Name: "Richard A. Franca D'Avila",
-    DayOff: "30",
+    DayOff: "8",
     MonthDayOff: "12",
     DayOffs: [],
-    Double: true,
+    Double: false,
     Times: ["V,V,B1,B1,B2,B2,B3,F,B3,B3,B2,B2,B2,B2,F,F,B3,B3,B1,B1,B2,F,B4,B3,B1,B3,B1,B3,F,F,B4"],
     Vacation: false
   },
 
   Sergio: {
     Name: 'Sergio Goebi Mendes Santos',
-    DayOff: "30",
+    DayOff: "5",
     MonthDayOff: "12",
     DayOffs: [],
-    Double: false,
+    Double: true,
     Times: ["BS,B2,B4,B4,F,F,B1,BS,BS,B2,B1,B4,F,F,B1,B3,B2,B1,BS,B2,F,B2,B4,BS,F,B1,B2,B4,B4,F,B2"],
     Vacation: false
   },
 
   GabrielP: {
     Name: 'Gabriel Pereira dos Santos',
-    DayOff: "31",
+    DayOff: "1",
     MonthDayOff: "12",
     DayOffs: [],
-    Double: false,
+    Double: true,
     Times: ["F,B3,B3,B3,B3,B3,F,B3,B3,B3,B3,B3,B3,F,B3,B3,B3,B3,B3,B3,F,F,B3,B3,F,B3,B3,B3,B3,B3,F"],
     Vacation: false
   }
